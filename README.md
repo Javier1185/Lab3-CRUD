@@ -1,63 +1,76 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+#  Laboratorio #3 - Implementación de CRUD
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Universidad:** Universidad Tecnológica de Panamá  
+**Facultad:** Ingeniería de Sistemas Computacionales  
+**Curso:** Desarrollo de Software VII  
+**Instructor:** Ing. Irina Fong  
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ⚙️ 1. Requisitos Previos
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 🧰 Tecnologías utilizadas
+- PHP >= 8.0
+- Composer
+- Laravel
+- MySQL 
+- Node.js / NPM
+- Servidor local (XAMPP)
+- Editor de código (Visual Studio Code)
+- Windows 11
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+### 🔧 Instalación y comandos utilizados
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- composer global require laravel/installer
+- Comando utilizado para crear la carpeta en htdocs:
+- laravel new Lab3_CRUD
+  
+---
+## flujo de comandos utilizados
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- php artisan make:model Product -m
+-  php artisan migrate
+-  php artisan vendor:publish --tag=crud
+-  php artisan make:crud products
+-  php artisan ui bootstrap
+- composer require laravel\ui
+---
+## Arquitectura MVC en Laravel
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## Imágenes de resultados
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+<img width="1316" height="471" alt="image" src="https://github.com/user-attachments/assets/85a2951a-d4db-46fd-965d-9247a6a2034b" />
+- 
+<img width="1354" height="441" alt="image" src="https://github.com/user-attachments/assets/3fa35a53-7c9b-4206-bab3-46cf80f2d48a" />
+- 
+<img width="1349" height="281" alt="image" src="https://github.com/user-attachments/assets/1584d5aa-3157-4e28-8716-60cb3bd8c76d" />
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+## Errores al momento de ejecutar:
+- Ninguno
+  
+---
 
-## Contributing
+## Fuentes de ayuda:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- https://www.youtube.com/watch?v=j5baJsM_Adc&t=111s
 
-## Code of Conduct
+---
+# Footer
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- Este laboratorio ha sido desarrollado por el estudiante de la Universidad Tecnológica de Panamá:
+- Nombre: Javier Forchiney
+- Correo: javier.forchiney@utp.ac.pa
+- Curso: Desarrollo de software 7
+- Instructor del Laboratorio: Irina Fong.
 
-## Security Vulnerabilities
+## Fecha de ejecución:
+- 25/04/2026
 
 If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
